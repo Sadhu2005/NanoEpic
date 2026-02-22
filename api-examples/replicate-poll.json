@@ -1,0 +1,8 @@
+{
+  "description": "Poll Replicate prediction. Use after Wait 5-20s. If status != succeeded, loop back with Wait.",
+  "method": "GET",
+  "url": "https://api.replicate.com/v1/predictions/{{ $json.id }}",
+  "headers": {
+    "Authorization": "Token {{ $env.REPLICATE_API_TOKEN }}"
+  }
+}

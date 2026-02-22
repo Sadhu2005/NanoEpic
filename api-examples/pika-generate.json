@@ -1,0 +1,15 @@
+{
+  "description": "Pika Labs — start video generation (async). Poll job status until ready, then download URL.",
+  "method": "POST",
+  "url": "https://api.pika.art/v1/generate",
+  "headers": {
+    "Authorization": "Bearer {{ $env.PIKA_API_KEY }}",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "prompt": "{{ $json.video_prompt }}",
+    "image_url": "{{ $json.image_url }}",
+    "duration": 4,
+    "aspect_ratio": "9:16"
+  }
+}

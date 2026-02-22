@@ -1,0 +1,10 @@
+Rate this short-form script for viral potential (1-10). Consider: hook strength, pacing, payoff, shareability.
+If weak, suggest specific improvements while keeping the same premise.
+
+Script:
+---
+{{script_text}}
+---
+
+Respond in JSON only:
+{"score": <1-10>, "reason": "<brief reason>", "improved_script": "<full improved script or empty if score >= 8>"}

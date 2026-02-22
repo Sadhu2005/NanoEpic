@@ -1,0 +1,14 @@
+Ultra cinematic 3D render, Unreal Engine 5,
+Octane render, Pixar-level lighting,
+dramatic volumetric light beams,
+hyper realistic textures,
+global illumination,
+sharp depth of field,
+film grain,
+vertical 9:16 composition,
+dynamic camera perspective,
+high detail,
+8k,
+dark atmospheric mood
+
+SCENE: {{scene_description}}

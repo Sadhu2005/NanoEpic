@@ -1,0 +1,10 @@
+Generate ONE viral YouTube Shorts idea. It must be:
+- Under 60 seconds when spoken
+- One clear hook + twist or payoff
+- Visual and cinematic (easy to show with 3D-style images and short clips)
+- Trend-aware (curiosity, emotion, or "what happens next")
+
+Respond with JSON only:
+{"title": "<short catchy title>", "hook": "<opening line that grabs attention>", "script": "<full 50-200 word script>", "scene_list": ["<scene 1 description>", "<scene 2 description>", ...]}
+
+Optional: if you know a trending angle (e.g. "mind trick", "hidden detail"), mention in a "trend_note" field.

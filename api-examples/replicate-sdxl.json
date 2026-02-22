@@ -1,0 +1,17 @@
+{
+  "description": "n8n HTTP Request — Replicate SDXL prediction (async). Returns prediction URL; poll with replicate-poll.json",
+  "method": "POST",
+  "url": "https://api.replicate.com/v1/predictions",
+  "headers": {
+    "Authorization": "Token {{ $env.REPLICATE_API_TOKEN }}",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "version": "stability-ai/sdxl:latest",
+    "input": {
+      "prompt": "{{ $json.image_prompt }}",
+      "aspect_ratio": "9:16",
+      "num_outputs": 1
+    }
+  }
+}

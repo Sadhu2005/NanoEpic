@@ -1,0 +1,5 @@
+Convert this scene description into a single image prompt for a 3D cinematic render. Keep it one paragraph, vivid, no dialogue. Style: Unreal Engine 5, dramatic lighting, vertical 9:16.
+
+Scene: {{scene_description}}
+
+Image prompt (one paragraph):

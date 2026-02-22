@@ -1,0 +1,10 @@
+Rate this hook for viral potential on YouTube Shorts (1-10). Consider: curiosity gap, emotion, clarity, trend alignment.
+If score is below 8, suggest one improved version that keeps the same idea but is punchier.
+
+Hook to rate:
+---
+{{hook_text}}
+---
+
+Respond in JSON only:
+{"score": <1-10>, "reason": "<brief reason>", "improved_if_low": "<improved hook or empty string if score >= 8>"}
